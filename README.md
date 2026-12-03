@@ -90,7 +90,6 @@ Directory-size scans have a time limit; **≥** indicates a partial size. Some p
 - Detailed NVMe SMART requires a separately installed `smartctl` in `/opt/homebrew/bin` or `/usr/local/bin` and permission to read the drive. It is not bundled, installed automatically or run through `sudo`. Missing SMART values remain unavailable.
 - The speed test writes/reads one unique 64–1024 MiB scratch file on the chosen folder’s drive, with file caching disabled, and removes it after completion or cancellation. Results depend on workload and the filesystem.
 - Model release/factory dates, custom widgets, privileged helpers, manual fan control, TRIM changes and automatic updates are not included in 0.3.0.
-- [Sensei comparison checklist (Russian)](docs/SENSEI_CHECKLIST.ru.md) · [Manual review checklist (Russian)](docs/TESTING.ru.md).
 
 ## Build from source
 
